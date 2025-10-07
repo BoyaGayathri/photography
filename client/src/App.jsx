@@ -78,8 +78,38 @@
 
 
 // src/App.jsx
+// import React from "react";
+// import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+// import Register from "./pages/Register";
+// import Login from "./pages/Login";
+// import Dashboard from "./pages/Dashboard";
+// import Bookings from "./pages/Bookings";
+// import AvailableDates from "./pages/AvailableDates";
+
+// function App() {
+//   return (
+//     <BrowserRouter>
+//       <Routes>
+//         {/* Redirect root "/" to login page */}
+//         <Route path="/" element={<Navigate to="/login" replace />} />
+
+//         {/* Auth pages */}
+//         <Route path="/register" element={<Register />} />
+//         <Route path="/login" element={<Login />} />
+
+//         {/* Admin pages */}
+//         <Route path="/admin/dashboard" element={<Dashboard />} />
+//         <Route path="/admin/bookings" element={<Bookings />} />
+//         <Route path="/admin/available-dates" element={<AvailableDates />} />
+//       </Routes>
+//     </BrowserRouter>
+//   );
+// }
+
+// export default App;
+
 import React from "react";
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
 import Register from "./pages/Register";
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
@@ -88,7 +118,7 @@ import AvailableDates from "./pages/AvailableDates";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         {/* Redirect root "/" to login page */}
         <Route path="/" element={<Navigate to="/login" replace />} />
@@ -102,7 +132,7 @@ function App() {
         <Route path="/admin/bookings" element={<Bookings />} />
         <Route path="/admin/available-dates" element={<AvailableDates />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 

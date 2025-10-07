@@ -8,7 +8,7 @@ export default function Login() {
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
   const navigate = useNavigate();
-
+ 
   // Auto-dismiss notification after 5 seconds
   useEffect(() => {
     if (message || error) {
@@ -206,4 +206,4 @@ export default function Login() {
       </motion.div>
     </section>
   );
-}
+}  
